@@ -28,40 +28,63 @@ Our work is centered around a simple idea:
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### Lunevon DI
+### Характеристики телефона
 
-Android device information and diagnostics in a focused engineering interface.
+**1.0.10 · Published in RuStore**
+
+Local Android device diagnostics and live hardware metrics.
 
 **Core areas**
-- CPU and memory
+- CPU, RAM and device
 - Battery and storage
-- Network information
-- Device characteristics
-- Local TXT / PDF reports
+- Network and sensors
+- PDF / TXT / JSON reports
 
 [**Website →**](https://lunevon.com/products/device-info/) · [**RuStore →**](https://www.rustore.ru/catalog/app/com.lunevon.deviceinfo)
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### Lunevon Signal
+
+**1.0.5 · Published in RuStore**
 
 Real-time Wi-Fi signal visualization and local connection analysis.
 
 **Core areas**
 - RSSI in dBm
-- Signal quality and trend
-- Recent signal trace
+- Quality and signal trend
+- Recent trace
 - Wi-Fi band and standard
 - RX / TX link information
 
 [**Website →**](https://lunevon.com/products/signal/) · [**RuStore →**](https://www.rustore.ru/catalog/app/com.lunevon.signal)
 
 </td>
+<td width="34%" valign="top">
+
+### Lunevon Light
+
+**1.0.1 · Published in RuStore**
+
+A local Android lux meter for ambient-light measurements.
+
+**Core areas**
+- Current illuminance (lux)
+- Real-time light graph
+- Saved measurement sessions
+- Local comparisons
+- No mandatory cloud account
+
+[**Website →**](https://lunevon.com/products/light/) · [**RuStore →**](https://www.rustore.ru/catalog/app/com.lunevon.light)
+
+</td>
 </tr>
 </table>
+
+Published versions cross-checked against the [public release registry](https://github.com/LUNEVON-LABS/lunevon-releases) and official RuStore listings on **12 December 2026**. Newer unreleased development builds are not represented as public releases.
 
 ---
 
